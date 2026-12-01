@@ -155,11 +155,13 @@ If verifying appendix exhibits through sampling:
 
 ## Section 3: Reproduction Environment
 
-Fill in your computer specifications (lines 252-255):
+Fill in your computer specifications (lines 252-256):
 - Operating System
 - Processor
 - Memory
 - Software versions
+- Use of AI: This review was assisted by [Claude Code (Opus 5.5)] to [check the package for completeness], [run and debug the code], [compare outputs with the manuscript], and [draft this report]. The verification team reviewed this work and remains accountable for this report, including any errors in it.
+  > Update the bracketed items based on your actual use of AI. Remove any tasks that do not apply.
 
 ## Example Completed Entry
 
