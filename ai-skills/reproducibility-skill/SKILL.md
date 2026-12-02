@@ -1,5 +1,5 @@
 ---
-name: wb-reproducibility-package
+name: reproducibility-skill
 description: Help an author prepare a complete World Bank reproducibility package from an existing research project (Stata, R, Python, Julia, Matlab, or mixed). Use whenever the user wants to organize or restructure project files for replication, build or check a replication package, write a replication README or data availability statement, set up a main/master script, check for common reproducibility failures, or asks "is this package complete", "what is missing for replication", "flag reproducibility issues", or "package this for submission". Use it even when the user only describes the goal (getting a paper's code and data ready for others to rerun) without naming the standard. The package this skill produces should pass World Bank reproducibility verification on first submission.
 ---
 
